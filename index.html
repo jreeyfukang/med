@@ -338,7 +338,7 @@
               try {
                   // 这里复用 fetchCloudAudio 逻辑，但针对下载需要更复杂的重试和 PCM 拼接
                   // 为了简化展示，这里还是保留之前的完整逻辑以支持50遍拼接
-                  const apiKey = ""; 
+                  const apiKey = "AIzaSyDxxxxxxxxx..."; 
                   const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${apiKey}`;
                   const targetVoiceName = item.apiVoice || selectedCharacter.apiVoice; 
                   
